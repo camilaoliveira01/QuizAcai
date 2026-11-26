@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/web/index.html</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/src/java/util/FabricaConexao.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/src/java/model/Pesquisa.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/src/java/dao/PesquisaDAO.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/src/java/controller/CadastrarPesquisaServlet.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/src/java/controller/RelatorioServlet.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/web/relatorios.jsp</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/nbproject/project.properties</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/web/editar.jsp</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/src/java/controller/ExcluirpesquisaServlet.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/src/java/controller/BuscarPesquisaServlet.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/QuizAcai/src/java/controller/AtualizarpesquisaServlet.java</file>
+        </group>
+    </open-files>
+</project-private>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>O Universo do Açaí - Quiz</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f3e5f5; color: #333; padding: 20px; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #4a148c; }
+        p.desc { text-align: center; color: #7b1fa2; margin-bottom: 30px; font-weight: bold; }
+        .pergunta { margin-bottom: 20px; }
+        label { font-weight: bold; display: block; margin-bottom: 8px; color: #4a148c; }
+        select, input[type="text"] { width: 100%; padding: 10px; border: 1px solid #ce93d8; border-radius: 6px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background-color: #7b1fa2; color: white; border: none; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; margin-top: 15px; }
+        button:hover { background-color: #4a148c; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>O Universo do Açaí 💜</h1>
+        <p class="desc">Descobre qual é o teu copo perfeito!</p>
+        
+        <form action="CadastrarPesquisaServlet" method="POST">
+            <div class="pergunta">
+                <label>Qual é o teu nome?</label>
+                <input type="text" name="nomeEntrevistado" required placeholder="Digita o teu nome completo">
+            </div>
+
+            <div class="pergunta">
+                <label>1. Qual o tamanho ideal para matar a vontade?</label>
+                <select name="q1" required>
+                    <option value="">Selecione...</option>
+                    <option value="1">1 - 300ml (Pequeno)</option>
+                    <option value="2">2 - 500ml (Médio)</option>
+                    <option value="3">3 - 700ml (Grande)</option>
+                    <option value="4">4 - 1 Litro (Gigante)</option>
+                </select>
+            </div>
+
+            <div class="pergunta">
+                <label>2. Qual é a base principal do teu copo?</label>
+                <select name="q2" required>
+                    <option value="">Selecione...</option>
+                    <option value="1">1 - Açaí puro tradicional</option>
+                    <option value="2">2 - Açaí com creme de Ninho</option>
+                    <option value="3">3 - Açaí com Cupuaçu</option>
+                    <option value="4">4 - Açaí com creme de Morango</option>
+                </select>
+            </div>
+
+            <div class="pergunta">
+                <label>3. Qual calda não pode faltar de maneira nenhuma?</label>
+                <select name="q3" required>
+                    <option value="">Selecione...</option>
+                    <option value="1">1 - Leite Condensado</option>
+                    <option value="2">2 - Mel natural</option>
+                    <option value="3">3 - Xarope de Guaraná</option>
+                    <option value="4">4 - Prefiro sem calda</option>
+                </select>
+            </div>
+
+            <div class="pergunta">
+                <label>4. Qual é a tua fruta favorita para acompanhar?</label>
+                <select name="q4" required>
+                    <option value="">Selecione...</option>
+                    <option value="1">1 - Banana em rodelas</option>
+                    <option value="2">2 - Morango fresco</option>
+                    <option value="3">3 - Kiwi</option>
+                    <option value="4">4 - Manga</option>
+                </select>
+            </div>
+
+            <div class="pergunta">
+                <label>5. Qual é o melhor complemento crocante?</label>
+                <select name="q5" required>
+                    <option value="">Selecione...</option>
+                    <option value="1">1 - Granola tradicional</option>
+                    <option value="2">2 - Flocos de Arroz</option>
+                    <option value="3">3 - Sucrilhos</option>
+                    <option value="4">4 - Chocoball</option>
+                </select>
+            </div>
+
+            <div class="pergunta">
+                <label>6. Qual é o teu complemento em pó obrigatório?</label>
+                <select name="q6" required>
+                    <option value="">Selecione...</option>
+                    <option value="1">1 - Leite em pó</option>
+                    <option value="2">2 - Paçoca esfarelada</option>
+                    <option value="3">3 - Farinha Láctea</option>
+                    <option value="4">4 - Amendoim triturado</option>
+                </select>
+            </div>
+
+            <div class="pergunta">
+                <label>7. Se pudesses colocar um adicional "premium", qual seria?</label>
+                <select name="q7" required>
+                    <option value="">Selecione...</option>
+                    <option value="1">1 - Creme de Avelã (Nutella)</option>
+                    <option value="2">2 - Bombom picado (Ouro Branco/Sonho de Valsa)</option>
+                    <option value="3">3 - Gotas de Chocolate</option>
+                    <option value="4">4 - KitKat</option>
+                </select>
+            </div>
+
+            <div class="pergunta">
+                <label>8. Como preferes a textura do teu açaí?</label>
+                <select name="q8" required>
+                    <option value="">Selecione...</option>
+                    <option value="1">1 - Bem congelado e firme</option>
+                    <option value="2">2 - Cremoso (ponto de gelado/sorvete)</option>
+                    <option value="3">3 - Mais líquido/derretido</option>
+                    <option value="4">4 - Metade açaí firme, metade creme suave</option>
+                </select>
+            </div>
+
+            <button type="submit">Finalizar e Guardar Pedido</button>
+        </form>
+    </div>
+</body>
+</html>
